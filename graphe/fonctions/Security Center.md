@@ -10,10 +10,10 @@ verifie_le: 2026-12-12
 # Security Center
 
 ## En clair
-non précisé
+Disponible depuis le 9 décembre 2026, à la sortie de sa bêta, pour les organisations Claude Enterprise. Security Center permet aux Owners de l'organisation, et aux membres qu'ils choisissent, de passer en revue les réglages de sécurité des conversations, de Cowork et de Claude Code. Le détail des réglages affichés et l'emplacement de Security Center dans l'interface ne sont pas précisés.
 
 ## Exemple
-non précisé
+Avant un audit interne, un Owner d'une organisation Claude Enterprise donne accès à Security Center à la responsable de la sécurité informatique. Elle y revoit les réglages de sécurité des conversations, de Cowork et de Claude Code, et prépare la liste des points à discuter avec l'auditeur.
 
 ## Liens
 fait_partie_de:: [[Claude Platform]]

@@ -10,10 +10,10 @@ verifie_le: 2026-12-12
 # Dispatch
 
 ## En clair
-non précisé
+Dépréciée depuis le 11 décembre 2026 : l'entrée du changelog porte l'étiquette officielle « Deprecated », alors que son titre dit Dispatch in Claude Cowork « retired » ; les deux indications sont rapportées telles quelles. Ce que permettait Dispatch n'est pas précisé, et aucun remplaçant n'est désigné. Les données Dispatch peuvent encore être enregistrées depuis l'application Claude Desktop, pour une durée limitée dont la fin n'est pas précisée.
 
 ## Exemple
-non précisé
+Une équipe qui utilisait Dispatch dans Claude Cowork ouvre l'application Claude Desktop pour y enregistrer ses données Dispatch avant la fin du délai. La marche à suivre et la date limite ne sont pas précisées.
 
 ## Liens
 fait_partie_de:: [[Claude]]

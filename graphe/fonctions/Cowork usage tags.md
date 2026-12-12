@@ -10,10 +10,10 @@ verifie_le: 2026-12-12
 # Cowork usage tags
 
 ## En clair
-non précisé
+En bêta depuis le 8 décembre 2026. Les administrateurs qui font tourner Claude Desktop sur un cloud tiers peuvent voir l'usage de Cowork regroupé par étiquette de projet, par exemple par client. Cowork est rattaché ici au produit Claude ; les clouds tiers concernés et les offres ne sont pas précisés.
 
 ## Exemple
-non précisé
+Un cabinet de conseil fait tourner Claude Desktop sur un cloud tiers et étiquette chaque projet Cowork au nom du client concerné. Son administrateur voit ensuite l'usage de Cowork client par client, pour suivre le travail fait pour chacun.
 
 ## Liens
 fait_partie_de:: [[Claude]]
