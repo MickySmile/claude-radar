@@ -5,6 +5,7 @@ Ce fichier est la spécification des scripts de `scripts/`. Ils font les étapes
 ## scripts/collecter.py
 
 - **Entrée** : `sources.yaml` ; option `--semaine AAAA-Sxx` (par défaut la semaine ISO en cours, heure de Paris).
+- **Pages suivantes** : si une source porte `pages: N` dans `sources.yaml`, le script lit aussi `<adresse>?page=2` à `?page=N` et les met bout à bout dans le même instantané. Sans cette clé, une seule page.
 - **Fait** : lit chaque adresse, trois essais espacés de dix secondes, délai de trente secondes. Écrit `data/snapshots/AAAA-Sxx/<id>.md` : un en-tête (adresse, date et heure UTC, code HTTP, `methode: script`, empreinte SHA-256), puis le texte de la page sans scripts ni styles.
 - **Statuts**, écrits dans `data/snapshots/AAAA-Sxx/_collecte.json` :
   - `collectee` ;

@@ -1,0 +1,37 @@
+{
+  "semaine": "2026-S50",
+  "sources": {
+    "changelog-claude": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "changelog-claude-code": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "digest-claude-code": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "notes-platform": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "modeles": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "modeles-retraits": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "offres": {
+      "compare": false,
+      "premiere_collecte": true
+    },
+    "academy": {
+      "compare": false,
+      "premiere_collecte": true
+    }
+  }
+}

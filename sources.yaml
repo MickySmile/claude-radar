@@ -8,6 +8,7 @@ sources:
   - id: changelog-claude
     url: https://claude.com/changelog
     type: changelog
+    pages: 2
     contextes: [catalogue, modeles, offres, gouvernance]
     note: "La première page ne couvrait que quatre jours le 10 décembre 2026 : suivre la pagination ou le flux RSS."
   - id: changelog-claude-code
