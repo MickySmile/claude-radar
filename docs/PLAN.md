@@ -5,7 +5,7 @@ Règle : une phase à la fois. À la fin de chaque phase, Claude lance le contr�
 Les actions marquées **Micky** se font à la main : Claude les liste et attend.
 
 ## Phase 0 · Socle
-- [ ] Objectif : un dépôt privé sous Git, le kit en place, les outils présents.
+- [x] Objectif : un dépôt privé sous Git, le kit en place, les outils présents.
 - Actions, Micky : créer le dépôt GitHub privé `claude-radar` ; y décompresser l'archive du kit ; `git add --chmod=+x .claude/hooks/garde-fou.sh` ; premier commit ; envoi vers GitHub ; connecter GitHub à Claude Code.
 - Actions, Claude (session cloud sur ce dépôt) : `pip install -r requirements.txt`.
 - Contrôle : `python3 --version` ; `jq --version` ; `git ls-files -s .claude/hooks/garde-fou.sh` ; `/context` ; `claude plugin validate .claude/skills` et `.claude/agents`.
@@ -77,3 +77,4 @@ Les actions marquées **Micky** se font à la main : Claude les liste et attend.
 
 | Date | Phase | Résultat | Écarts |
 | --- | --- | --- | --- |
+| 2026-12-12 | 0 · Socle | Passé : Python 3.13.18, jq 1.7, hook en 100755, CLAUDE.md chargé (36 lignes), 2 skills et 6 sous-agents valides | `/context` et `claude doctor` non rejouables depuis ce shell ; CLAUDE.md vu chargé dans la session. Travail sur `claude/gifted-bell-4wzokq`, pas sur `claude/veille-AAAA-Sxx` |
