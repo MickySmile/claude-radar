@@ -1,0 +1,53 @@
+{
+  "semaine": "2026-S50",
+  "sources": {
+    "changelog-claude": {
+      "statut": "collectee",
+      "adresse": "https://claude.com/changelog",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/changelog-claude.md"
+    },
+    "changelog-claude-code": {
+      "statut": "collectee",
+      "adresse": "https://code.claude.com/docs/en/changelog",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/changelog-claude-code.md"
+    },
+    "digest-claude-code": {
+      "statut": "collectee",
+      "adresse": "https://code.claude.com/docs/en/whats-new",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/digest-claude-code.md"
+    },
+    "notes-platform": {
+      "statut": "collectee",
+      "adresse": "https://platform.claude.com/docs/en/release-notes/overview",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/notes-platform.md"
+    },
+    "modeles": {
+      "statut": "collectee",
+      "adresse": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/modeles.md"
+    },
+    "modeles-retraits": {
+      "statut": "collectee",
+      "adresse": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/modeles-retraits.md"
+    },
+    "offres": {
+      "statut": "collectee",
+      "adresse": "https://claude.com/pricing",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/offres.md"
+    },
+    "academy": {
+      "statut": "collectee",
+      "adresse": "https://academy.claude.com",
+      "code_http": 200,
+      "instantane": "data/snapshots/2026-S50/academy.md"
+    }
+  }
+}
