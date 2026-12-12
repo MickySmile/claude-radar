@@ -31,7 +31,7 @@ Parcourt `graphe/` et `content/`. Affiche une ligne par écart (code, fichier, m
 | C3 | Un événement a deux lignes `prouve_par::`, ou une seule si son adresse commence par celle d'une source de type `changelog`. |
 | C4 | Le `type_evenement` est dans la liste ci-dessous ; `notion` pointe vers une note existante. |
 | C5 | Aucun fichier de `graphe/evenements/` n'a été modifié après son premier commit. |
-| C6 | Une note de notion a un `type` et un `stade` (ou un `etat`) dans les listes du gabarit, un `nom` non vide, et son fichier porte ce nom. |
+| C6 | Une note de notion a un `type` et un `stade` (ou un `etat`) dans les listes du gabarit, un `nom` non vide, et son fichier porte ce nom. « non précisé » est accepté comme stade ou état ; une offre ou une règle peut n'avoir aucun stade. |
 | C7 | Le stade d'une notion est celui que donne le dernier événement de sa biographie. |
 | C8 | Une fonction a au moins une ligne `fait_partie_de::` vers une note de type produit. |
 | C9 | Chaque ligne `disponible_sur::` pointe vers une note de type surface et indique un type de compte. |
