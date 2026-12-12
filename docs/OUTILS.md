@@ -66,6 +66,24 @@ Parcourt `graphe/` et `content/`. Affiche une ligne par écart (code, fichier, m
 | `offre-creee`, `offre-modifiee`, `offre-supprimee`, `limite-modifiee`, `tarif-modifie`, `regle-mise-a-jour` | sans stade |
 | `evenement-corrige`, `evenement-annule` | recalculé sans l'événement visé |
 
+## Règles d'arbitrage des signaux (décisions de Micky, 12 décembre 2026)
+
+Elles s'appliquent à l'étape 9 de PB0, avant de classer un signal incertain.
+
+| # | Cas | Règle |
+| --- | --- | --- |
+| A1 | Nom de la notion | Le nom officiel est celui du titre de l'entrée du changelog. Les autres noms vus dans les preuves deviennent des alias. |
+| A2 | Deux sources diffèrent selon le produit | Les deux sont vraies : une disponibilité par produit, chacune avec sa preuve. |
+| A3 | Stade non écrit dans la preuve | Stade « non précisé », jamais deviné. |
+| A4 | Date floue (un mois, une saison) | Une fourchette : premier et dernier jour de la période citée. |
+| A5 | Hors périmètre (page de statut, par exemple) | Le signal est ignoré, et noté comme tel au journal. |
+| A6 | Notion absente du graphe | Créer sa note et sa fiche, au stade que donne l'événement, sinon « non précisé », avec `publication: retenu`. |
+| A7 | Cowork | Ses fonctions font partie du produit Claude. Les étiquettes officielles sont gardées telles quelles (Dispatch reste « Deprecated »). |
+
+## Dépouillement du changelog de Claude Code
+
+Pour la source `changelog-claude-code`, seules les nouveautés, les changements et les retraits donnent un signal. Les corrections de bugs sont ignorées. Plafond de signaux pour cette source : 80 (30 pour les autres).
+
 ## Correspondance avec les noms cités dans les playbooks
 
 Les playbooks nomment des savoir-faire. Voici ce qui les réalise dans ce dépôt.
