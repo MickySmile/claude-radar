@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./sources.yaml)",
+      "Edit(./.claude/**)",
+      "Edit(./domaine/**)",
+      "Edit(./playbooks/**)",
+      "WebSearch",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)"
+    ],
+    "allow": [
+      "WebFetch(domain:claude.com)",
+      "WebFetch(domain:code.claude.com)",
+      "WebFetch(domain:platform.claude.com)",
+      "WebFetch(domain:academy.claude.com)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(python3 scripts/*)",
+      "Bash(python3 -m unittest *)",
+      "Bash(git status*)",
+      "Bash(git diff *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git switch *)",
+      "Bash(git push origin claude/*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/garde-fou.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

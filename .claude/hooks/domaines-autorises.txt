@@ -1,0 +1,7 @@
+# Un domaine par ligne, sans https://.
+# Correspondance exacte : un sous-domaine se déclare sur sa propre ligne.
+# Toute adresse de sources.yaml doit avoir son domaine ici.
+claude.com
+code.claude.com
+platform.claude.com
+academy.claude.com

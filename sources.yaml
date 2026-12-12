@@ -1,0 +1,41 @@
+# Les seules pages que le Radar a le droit de lire.
+# Modifié à la main par Micky : les agents proposent une correction, ils n'écrivent pas ici.
+# Chaque domaine cité figure aussi dans .claude/hooks/domaines-autorises.txt
+# et dans les domaines autorisés de l'environnement cloud.
+version: "0.1"
+verifie_le: "2026-12-10"
+sources:
+  - id: changelog-claude
+    url: https://claude.com/changelog
+    type: changelog
+    contextes: [catalogue, modeles, offres, gouvernance]
+    note: "La première page ne couvrait que quatre jours le 10 décembre 2026 : suivre la pagination ou le flux RSS."
+  - id: changelog-claude-code
+    url: https://code.claude.com/docs/en/changelog
+    type: changelog
+    contextes: [catalogue]
+  - id: digest-claude-code
+    url: https://code.claude.com/docs/en/whats-new
+    type: page
+    contextes: [catalogue]
+  - id: notes-platform
+    url: https://platform.claude.com/docs/en/release-notes/overview
+    type: changelog
+    contextes: [catalogue, modeles]
+  - id: modeles
+    url: https://platform.claude.com/docs/en/about-claude/models/overview
+    type: page
+    contextes: [modeles]
+  - id: modeles-retraits
+    url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+    type: page
+    contextes: [modeles]
+  - id: offres
+    url: https://claude.com/pricing
+    type: page
+    contextes: [offres]
+  - id: academy
+    url: https://academy.claude.com
+    type: page
+    contextes: [apprentissage]
+    a_verifier: true
