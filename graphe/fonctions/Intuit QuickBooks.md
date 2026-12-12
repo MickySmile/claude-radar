@@ -17,8 +17,10 @@ non précisé
 
 ## Liens
 fait_partie_de:: [[Claude]]
+absorbe:: [[QuickBooks connector]]
 
 ## Biographie
+a_vecu:: [[2026-12-07 QuickBooks connector absorbée]]
 a_vecu:: [[2026-12-08 Intuit QuickBooks généralisée]]
 
 ## Sources
