@@ -3,7 +3,7 @@ type: fonction
 nom: "Explore"
 alias: []
 stade: beta
-publication: vert
+publication: valide
 verifie_le: 2026-12-12
 ---
 
