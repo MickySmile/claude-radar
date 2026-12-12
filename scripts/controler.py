@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Contrôle le graphe et les contenus selon les règles C1 à C16 de docs/OUTILS.md.
+"""Contrôle le graphe et les contenus selon les règles C1 à C17 de docs/OUTILS.md.
 
 Usage : python3 scripts/controler.py [racine]
 Affiche une ligne par écart (code, fichier, message) ; sort avec 1 s'il y en a un.
@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 import yaml
 
 NON_PRECISE = "non précisé"  # CLAUDE.md : ce qui manque s'écrit « non précisé »
-TYPES_NOTION = {"produit", "fonction", "surface", "modele", "offre", "regle"}
+TYPES_NOTION = {"produit", "fonction", "surface", "modele", "offre", "regle", "ligne"}
 STADES = {"annoncee", "apercu-de-recherche", "beta", "disponible", "depreciee", "retiree"}
 ETATS = {"actif", "herite", "deprecie", "retire"}
 COMPTES = {"Individual", "Team", "Enterprise", "API"}
@@ -165,7 +165,7 @@ def controler(racine):
             if genre == "modele":
                 if meta.get("etat") not in ETATS | {NON_PRECISE}:
                     ecart("C6", chemin, f"etat invalide : {meta.get('etat')}")
-            elif genre in ("offre", "regle"):
+            elif genre in ("offre", "regle", "ligne"):
                 if "stade" in meta and meta["stade"] not in STADES | {NON_PRECISE}:
                     ecart("C6", chemin, f"stade invalide : {meta.get('stade')}")
             elif meta.get("stade") not in STADES | {NON_PRECISE}:
@@ -193,6 +193,11 @@ def controler(racine):
                 if not any((note(cible(l)) in notes and notes[note(cible(l))][0].get("type") == "produit")
                            for l in lignes(corps, "fait_partie_de")):
                     ecart("C8", chemin, "fonction sans fait_partie_de:: vers un produit")
+
+            if genre == "modele":  # C17
+                if not any((note(cible(l)) in notes and notes[note(cible(l))][0].get("type") == "ligne")
+                           for l in lignes(corps, "appartient_a")):
+                    ecart("C17", chemin, "modèle sans appartient_a:: vers une ligne")
 
             for l in lignes(corps, "disponible_sur"):  # C9
                 n = note(cible(l))

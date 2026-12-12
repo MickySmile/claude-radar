@@ -13,7 +13,9 @@ FICHIERS = {
     ".claude/hooks/domaines-autorises.txt": "# commentaire\nclaude.com\n",
     "graphe/produits/Claude.md": "---\ntype: produit\nnom: Claude\nalias: [claude.ai]\nstade: non précisé\npublication: retenu\n---\n# Claude\n",
     "graphe/surfaces/Web.md": "---\ntype: surface\nnom: Web\nstade: disponible\npublication: retenu\n---\n# Web\n",
-    "graphe/modeles/Claude Opus 5.5.md": "---\ntype: modele\nnom: Claude Opus 5.5\netat: actif\npublication: retenu\n---\n# Claude Opus 5.5\n",
+    "graphe/modeles/Claude Opus 5.5.md": "---\ntype: modele\nnom: Claude Opus 5.5\netat: actif\npublication: retenu\n---\n# Claude Opus 5.5\n"
+    "appartient_a:: [[Claude Opus]]\n",
+    "graphe/lignes/Claude Opus.md": "---\ntype: ligne\nnom: Claude Opus\npublication: retenu\n---\n# Claude Opus\n",
     "graphe/offres/Pro.md": "---\ntype: offre\nnom: Pro\npublication: retenu\n---\n# Pro\n",
     "graphe/fonctions/Projects.md": "---\ntype: fonction\nnom: Projects\nstade: beta\npublication: retenu\n---\n# Projects\n"
     "fait_partie_de:: [[Claude]]\n",
@@ -67,6 +69,7 @@ CAS = {
     "C13": (None, remplacer("content/notebook/Bases.md", "perimee: false\npublication: retenu", "perimee: true\npublication: vert")),
     "C14": (None, remplacer("graphe/offres/Pro.md", "nom: Pro", "nom: Pro\nalias: [CLAUDE.AI]")),
     "C15": (None, remplacer("graphe/fonctions/Memory.md", "verifie_le: 2026-12-12", "verifie_le: AAAA-MM-JJ")),
+    "C17": (None, remplacer("graphe/modeles/Claude Opus 5.5.md", "[[Claude Opus]]", "[[Claude]]")),
     "C16": (None, remplacer("sources.yaml", "https://claude.com/changelog", "https://exemple.org/changelog")),
 }
 
@@ -90,8 +93,8 @@ class TestControler(unittest.TestCase):
     def test_temoin_sans_ecart(self):
         self.assertEqual(controler.controler(self.r), [])
 
-    def test_seize_regles(self):
-        self.assertEqual(len(CAS), 16)
+    def test_dix_sept_regles(self):
+        self.assertEqual(len(CAS), 17)
         for code, (vert, rouge) in CAS.items():
             with self.subTest(code=code):
                 self.setUp()
