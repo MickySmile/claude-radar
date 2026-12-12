@@ -10,10 +10,10 @@ verifie_le: 2026-12-12
 # Unified Claude
 
 ## En clair
-non précisé
+Stade : non précisé. Depuis le 9 décembre 2026, Unified Claude fonctionne avec des clés de chiffrement gérées par le client (CMEK), c'est-à-dire des clés que l'organisation détient elle-même. Ce qu'est Unified Claude, à quoi il sert et les offres concernées : non précisé.
 
 ## Exemple
-non précisé
+Une banque exige que ses données soient chiffrées avec ses propres clés. Son responsable sécurité relève que, depuis le 9 décembre 2026, Unified Claude accepte ce type de clés. Les offres concernées et la marche à suivre restent à vérifier : la source ne les précise pas.
 
 ## Liens
 fait_partie_de:: [[Claude]]
