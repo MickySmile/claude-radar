@@ -3,7 +3,7 @@ type: fonction
 nom: "Dispatch"
 alias: ["Dispatch in Claude Cowork"]
 stade: depreciee
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

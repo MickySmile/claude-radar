@@ -3,7 +3,7 @@ type: fonction
 nom: "Intuit QuickBooks"
 alias: []
 stade: disponible
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

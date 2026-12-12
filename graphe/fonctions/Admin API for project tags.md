@@ -3,7 +3,7 @@ type: fonction
 nom: "Admin API for project tags"
 alias: []
 stade: beta
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

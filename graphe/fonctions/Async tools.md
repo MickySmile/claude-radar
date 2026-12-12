@@ -3,7 +3,7 @@ type: fonction
 nom: "Async tools"
 alias: []
 stade: disponible
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

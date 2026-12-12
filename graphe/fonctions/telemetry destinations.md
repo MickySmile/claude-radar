@@ -3,7 +3,7 @@ type: fonction
 nom: "telemetry destinations"
 alias: []
 stade: non précisé
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

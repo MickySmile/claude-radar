@@ -3,7 +3,7 @@ type: fonction
 nom: "Security Center"
 alias: ["Security center"]
 stade: disponible
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

@@ -3,7 +3,7 @@ type: fonction
 nom: "Cowork usage tags"
 alias: []
 stade: beta
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 

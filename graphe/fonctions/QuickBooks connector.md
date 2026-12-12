@@ -3,7 +3,7 @@ type: fonction
 nom: "QuickBooks connector"
 alias: []
 stade: depreciee
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 
