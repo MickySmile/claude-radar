@@ -66,6 +66,36 @@ Parcourt `graphe/` et `content/`. Affiche une ligne par écart (code, fichier, m
 | `offre-creee`, `offre-modifiee`, `offre-supprimee`, `limite-modifiee`, `tarif-modifie`, `regle-mise-a-jour` | sans stade |
 | `evenement-corrige`, `evenement-annule` | recalculé sans l'événement visé |
 
+Un événement correctif (`evenement-corrige`) nomme l'événement visé dans la propriété `corrige` (lien `[[…]]`) et dit dans son corps ce qui change. L'événement visé reste tel quel.
+
+## Règles d'arbitrage des signaux (décisions de Micky, 12 décembre 2026)
+
+Elles s'appliquent à l'étape 9 de PB0, avant de classer un signal incertain.
+
+| # | Cas | Règle |
+| --- | --- | --- |
+| A1 | Nom de la notion | Le nom officiel est celui du titre de l'entrée du changelog. Les autres noms vus dans les preuves deviennent des alias. |
+| A2 | Deux sources diffèrent selon le produit | Les deux sont vraies : une disponibilité par produit, chacune avec sa preuve. |
+| A3 | Stade non écrit dans la preuve | Stade « non précisé », jamais deviné. |
+| A4 | Date floue (un mois, une saison) | Une fourchette : premier et dernier jour de la période citée. |
+| A5 | Hors périmètre (page de statut, par exemple) | Le signal est ignoré, et noté comme tel au journal. |
+| A6 | Notion absente du graphe | Créer sa note et sa fiche, au stade que donne l'événement, sinon « non précisé », avec `publication: retenu`. |
+| A7 | Cowork | Ses fonctions font partie du produit Claude. Les étiquettes officielles sont gardées telles quelles (Dispatch reste « Deprecated »). |
+| A8 | Étiquette de stade publiée (décision du 13 décembre 2026) | Elle l'emporte sur A3 et A6 : une notion nouvelle prend le stade de son étiquette officielle (IP Allowlist API : « Beta »). « Non précisé » seulement sans étiquette ni stade écrit. |
+| A9 | Rattachement par la page des notes de Claude Platform | Une fonction prouvée par la seule page `notes-platform`, sans autre produit nommé, fait partie de Claude Platform : la page déclare lister les changements de la Claude API, des SDK et de la Claude Console. |
+| A10 | Nom tiré d'un titre | Le nom est la partie du titre qui nomme la chose, sans le verbe ni la phrase autour (« Auto mode for custom tools », « connector requests ») ; sans titre (notes de Claude Platform), le texte du lien qui la nomme (« pause an agent »). |
+| A11 | Deux noms pour une même offre de plugin | Une seule notion, au nom de l'entrée qui annonce sa disponibilité (Intuit QuickBooks) ; l'autre nom (QuickBooks Financial Platform) n'a pas de note. |
+| A12 | Absorption décidée par Micky, sans annonce d'Anthropic | Une fiche de cannibalisation `publication: retenu`, sans événement `notion-absorbee` (cas de Cowork → Claude). |
+
+## Dépouillement du changelog de Claude Code
+
+Décision de Micky du 13 décembre 2026 (elle remplace les règles précédentes) :
+
+- Les signaux de Claude Code viennent du changelog complet (`changelog-claude-code`).
+- Seules comptent les lignes qui annoncent un ajout, un retrait ou une dépréciation. Les corrections de bugs et les « improvements » sont ignorés.
+- Un signal par version : il regroupe les lignes retenues de cette version, avec le numéro de version et sa date.
+- « What's new » (`digest-claude-code`) reste une source secondaire : quand elle reprend, elle sert de preuve, jamais de source de signaux. Le 12 décembre 2026, elle s'arrêtait à la semaine 37 (septembre 2026).
+
 ## Correspondance avec les noms cités dans les playbooks
 
 Les playbooks nomment des savoir-faire. Voici ce qui les réalise dans ce dépôt.

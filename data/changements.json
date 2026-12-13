@@ -1,0 +1,272 @@
+{
+ "semaine": "2026-S50",
+ "signaux": "data/signaux/2026-S50.md",
+ "changements": [
+  {
+   "id": "C01",
+   "signaux": [
+    "S01"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C02",
+   "signaux": [
+    "S02"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C03",
+   "signaux": [
+    "S03"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C04",
+   "signaux": [
+    "S04"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C05",
+   "signaux": [
+    "S05",
+    "S28"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C06",
+   "signaux": [
+    "S06"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C07",
+   "signaux": [
+    "S07",
+    "S32"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C08",
+   "signaux": [
+    "S08",
+    "S30"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C09",
+   "signaux": [
+    "S09",
+    "S31"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C10",
+   "signaux": [
+    "S10"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C11",
+   "signaux": [
+    "S11",
+    "S33"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C12",
+   "signaux": [
+    "S12",
+    "S37"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C13",
+   "signaux": [
+    "S13",
+    "S34"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C14",
+   "signaux": [
+    "S14"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C15",
+   "signaux": [
+    "S15"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C16",
+   "signaux": [
+    "S16",
+    "S42",
+    "S39"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C17",
+   "signaux": [
+    "S17",
+    "S40"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C18",
+   "signaux": [
+    "S18"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C19",
+   "signaux": [
+    "S19"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C20",
+   "signaux": [
+    "S20"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C21",
+   "signaux": [
+    "S21"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C22",
+   "signaux": [
+    "S22"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C23",
+   "signaux": [
+    "S23"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C24",
+   "signaux": [
+    "S24"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C25",
+   "signaux": [
+    "S25"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C26",
+   "signaux": [
+    "S26"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C27",
+   "signaux": [
+    "S27"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C28",
+   "signaux": [
+    "S29"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C29",
+   "signaux": [
+    "S35"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C30",
+   "signaux": [
+    "S36"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C31",
+   "signaux": [
+    "S38"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  },
+  {
+   "id": "C32",
+   "signaux": [
+    "S41"
+   ],
+   "statut": "confirme",
+   "regle": "annonce datée d'Anthropic (source de type changelog)"
+  }
+ ]
+}
