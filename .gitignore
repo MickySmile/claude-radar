@@ -5,3 +5,5 @@ CLAUDE.local.md
 .env.*
 graphe/.obsidian/
 __pycache__/
+site/docs/
+site/public/

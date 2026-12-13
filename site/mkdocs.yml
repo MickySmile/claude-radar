@@ -1,0 +1,9 @@
+site_name: Claude Radar
+docs_dir: docs   # écrit par scripts/lot.py, jamais à la main
+site_dir: public
+theme:
+  name: material
+  language: fr
+validation:
+  links:
+    not_found: warn

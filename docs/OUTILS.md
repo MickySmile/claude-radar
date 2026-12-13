@@ -115,6 +115,14 @@ Les playbooks nomment des savoir-faire. Voici ce qui les réalise dans ce dépô
 
 Deux précisions sur PB6. La file d'attente est la description de la pull request. La validation de Micky est la fusion de cette pull request ; la construction du site et sa mise en ligne se font à la fusion.
 
-## À spécifier en v0.2
+## scripts/lot.py
 
-`scripts/lot.py` (tri « à publier » et « retenus », assemblage de la lettre) et la construction du site, avec le choix du générateur.
+Réalise `decider-publication`, `lettre-semaine` et la partie OUTIL de `construire-site` (PB6, étapes 4, 6, 8 et 9). Spécifié le 13 décembre 2026 (phase 5).
+
+- **Entrée** : `graphe/` et `content/` ; arguments facultatifs `[racine] [sortie]` (par défaut `.` et `site/docs`).
+- **Tri** (étape 4) : une note est publiée si `publication` vaut `vert` ou `valide`. Une leçon ou une cannibalisation qui cite une note non publiée est retenue, en cascade. Un événement est publié si la notion qu'il concerne l'est ; il n'a pas de verdict propre.
+- **Liens** (décision de Micky du 13 décembre 2026) : un lien `[[…]]` vers une note publiée devient un lien vers sa page ; un lien vers une note retenue devient le nom seul, sans lien ni contenu.
+- **Lettre** (étape 6) : le bilan de la semaine, s'il est publiable, devient la lettre ; seules restent ses lignes dont tous les liens visent des notes publiées. Aucun texte nouveau.
+- **Pages** (étape 8) : une page par note publiée, sans en-tête YAML, dans `site/docs/` (vidé à chaque passage) ; à la fin, « Dernière vérification » avec `verifie_le`, sinon `date_constat`. Toute ligne qui contient `data/` est retirée. Une page d'accueil liste les fiches, règles, leçons et lettres.
+- **Vérification** (étape 9) : aucune page sans verdict vert ou validé ; aucune page qui contient `data/`. Sort avec 1 sinon.
+- **Construction et mise en ligne** : MkDocs Material (`site/mkdocs.yml`, sortie `site/public/`, ni l'un ni l'autre versionnés) ; à chaque envoi sur `main`, `.github/workflows/site.yml` lance `controler.py`, `lot.py`, `mkdocs build --strict`, vérifie qu'aucun `data/snapshots` n'apparaît, puis déploie sur GitHub Pages. Aucun secret : le déploiement utilise le jeton fourni par GitHub Actions.
