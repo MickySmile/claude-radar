@@ -89,9 +89,12 @@ Elles s'appliquent à l'étape 9 de PB0, avant de classer un signal incertain.
 
 ## Dépouillement du changelog de Claude Code
 
-Décision du 13 décembre 2026 : les signaux de Claude Code viennent de la page « What's new » (source `digest-claude-code`). Le changelog complet (`changelog-claude-code`) ne donne plus de signal : il sert seulement de preuve, pour dater ou confirmer un signal de « What's new ».
+Décision de Micky du 13 décembre 2026 (elle remplace les règles précédentes) :
 
-Règle précédente, du 12 décembre 2026, remplacée : seules les nouveautés, les changements et les retraits du changelog complet donnaient un signal, corrections de bugs ignorées, plafond de 80.
+- Les signaux de Claude Code viennent du changelog complet (`changelog-claude-code`).
+- Seules comptent les lignes qui annoncent un ajout, un retrait ou une dépréciation. Les corrections de bugs et les « improvements » sont ignorés.
+- Un signal par version : il regroupe les lignes retenues de cette version, avec le numéro de version et sa date.
+- « What's new » (`digest-claude-code`) reste une source secondaire : quand elle reprend, elle sert de preuve, jamais de source de signaux. Le 12 décembre 2026, elle s'arrêtait à la semaine 37 (septembre 2026).
 
 ## Correspondance avec les noms cités dans les playbooks
 
