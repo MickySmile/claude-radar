@@ -26,3 +26,6 @@ Un exercice que l'apprenant vérifie seul. Résultat attendu : ce qu'il doit voi
 
 ## À retenir
 - Une idée par ligne, trois lignes au plus.
+
+## Sources
+- [Titre de la page](https://exemple) · lu le AAAA-MM-JJ

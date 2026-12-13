@@ -20,6 +20,7 @@ fait_partie_de:: [[Claude Platform]]
 
 ## Biographie
 a_vecu:: [[2026-12-10 Message Batch modifiée]]
+a_vecu:: [[2026-12-10 Message Batch corrigée]]
 
 ## Sources
 - [Claude Platform release notes - Claude Platform Docs](https://platform.claude.com/docs/en/release-notes/overview) · lu le 2026-12-12
