@@ -4,7 +4,7 @@ titre: "Security Center : revoir les réglages de sécurité de son organisation
 niveau: decouverte
 offre_minimale: Enterprise
 perimee: false
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 
@@ -34,3 +34,7 @@ Pour aller plus loin sur ton propre compte, il faut une offre Enterprise et êtr
 - Security Center est disponible depuis le 9 décembre 2026, pour les organisations Claude Enterprise.
 - Il couvre les réglages de sécurité des conversations, de Cowork et de Claude Code.
 - Les Owners y ont accès, et peuvent l'ouvrir à des membres de leur choix.
+
+## Sources
+- [Changelog | Claude by Anthropic](https://claude.com/changelog) · lu le 2026-12-12
+- [Claude Platform release notes - Claude Platform Docs](https://platform.claude.com/docs/en/release-notes/overview) · lu le 2026-12-12

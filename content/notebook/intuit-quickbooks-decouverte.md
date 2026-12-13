@@ -4,7 +4,7 @@ titre: "Intuit QuickBooks : tenir sa comptabilité QuickBooks depuis Claude"
 niveau: decouverte
 offre_minimale: "non précisé"
 perimee: false
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 
@@ -35,3 +35,6 @@ Pour aller plus loin sur ton propre compte, il faut utiliser QuickBooks ; l'offr
 - Intuit QuickBooks est un plugin disponible dans Claude depuis le 8 décembre 2026.
 - Il sert à classer les transactions, rapprocher les comptes et gérer les factures dans QuickBooks.
 - Il remplace l'ancien QuickBooks connector, qui cesse de fonctionner en janvier 2027.
+
+## Sources
+- [Changelog | Claude by Anthropic](https://claude.com/changelog) · lu le 2026-12-12

@@ -15,9 +15,7 @@ enseigne:: [[Centralized management]]
 prerequis:: aucun
 
 ## Le concept
-Centralized management est au stade disponible depuis le 8 décembre 2026, à la sortie de sa bêta. Quand une organisation parente est inscrite et compte une organisation Claude Enterprise, on peut créer sur admin.claude.com des clés Admin API qui valent pour toutes ses organisations. Les clés Admin API créées désormais depuis claude.ai ou la Claude Console restent limitées à une organisation ; celles qui existaient déjà conservent leurs accès. Une entreprise peut aussi relier plus d'un fournisseur d'identité, le service qui gère les connexions de ses salariés.
-
-Sources : [Changelog | Claude by Anthropic](https://claude.com/changelog) et [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview), entrées du 2026-12-08, lues le 2026-12-12.
+Centralized management est au stade disponible depuis le 8 décembre 2026, à la sortie de sa bêta. Quand une organisation parente est inscrite et compte une organisation Claude Enterprise, on peut créer sur admin.claude.com des clés Admin API qui valent pour toutes ses organisations. Les nouvelles clés Admin API créées depuis claude.ai ou la Claude Console couvrent une seule organisation ; celles qui existaient déjà conservent leurs accès. Une entreprise peut aussi relier plus d'un fournisseur d'identité, le service qui gère les connexions de ses salariés.
 
 ## Un exemple
 Un groupe a deux filiales, chacune avec son organisation, dont une sur Claude Enterprise. Une fois l'organisation parente inscrite, l'équipe informatique crée sur admin.claude.com une seule clé Admin API qui sert dans les deux organisations.
@@ -36,3 +34,8 @@ Pour aller plus loin sur ton propre compte, il faut une offre Enterprise ; les d
 - Centralized management est disponible depuis le 8 décembre 2026.
 - Une clé Admin API créée sur admin.claude.com vaut pour toutes les organisations de l'organisation parente ; une clé créée désormais depuis claude.ai ou la Claude Console n'en couvre qu'une, et les clés existantes conservent leurs accès.
 - Une entreprise peut relier plusieurs fournisseurs d'identité.
+
+## Sources
+Entrées du 2026-12-08 sur les deux pages.
+- [Changelog | Claude by Anthropic](https://claude.com/changelog) · lu le 2026-12-12
+- [Claude Platform release notes - Claude Platform Docs](https://platform.claude.com/docs/en/release-notes/overview) · lu le 2026-12-12

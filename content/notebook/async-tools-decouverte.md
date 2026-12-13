@@ -4,7 +4,7 @@ titre: "Async tools : Claude continue pendant qu'un outil travaille"
 niveau: decouverte
 offre_minimale: "non précisé"
 perimee: false
-publication: retenu
+publication: vert
 verifie_le: 2026-12-12
 ---
 
@@ -36,3 +36,7 @@ Pour aller plus loin, il faut un accès à la Claude Platform ; l'offre minimale
 - Async tools est disponible sur la Messages API depuis le 9 décembre 2026, et en bêta dans Claude Managed Agents.
 - L'application signale qu'un outil tourne encore (`"running"`), puis envoie son résultat plus tard.
 - Pendant l'attente, Claude continue son travail.
+
+## Sources
+- [Changelog | Claude by Anthropic](https://claude.com/changelog) · lu le 2026-12-12
+- [Claude Platform release notes - Claude Platform Docs](https://platform.claude.com/docs/en/release-notes/overview) · lu le 2026-12-12
